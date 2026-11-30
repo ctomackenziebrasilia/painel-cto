@@ -1,35 +1,54 @@
 {
- "atualizado": "2026-11-23",
- "proxima": "2026-11-30",
+ "atualizado": "2026-11-30",
+ "proxima": "2026-12-07",
  "radarNovasSemana": [
-  "OBECON",
-  "ONE",
-  "ONANO",
-  "OBIATEC",
-  "OBICT",
-  "PURPLE COMET",
-  "FEBRACE",
-  "BEBRAS",
-  "OBN"
+  "OBSAT",
+  "OBBS",
+  "IYPT BRASIL",
+  "TM²",
+  "OBS",
+  "IAAC",
+  "LIGMAT",
+  "VITALIS",
+  "OBAPO",
+  "IYMC"
  ],
  "radarManual": [
   {
    "prioridade": "alta",
-   "titulo": "OBIATEC (Seleta Educação)",
-   "oque": "Inscrições já abertas. Conferir nome completo, segmentos e custo no regulamento.",
-   "link": "https://www.seletaeducacao.com.br/"
-  },
-  {
-   "prioridade": "média",
    "titulo": "OBE – Olimpíada Brasileira de Estatística (ICMC-USP)",
-   "oque": "Site não abriu. Conferir taxa para escola privada, regulamento e calendário 2027. Não oficial (Jornal da USP): escola privada a partir de R$ 49,90.",
-   "link": "https://obe.icmc.usp.br/"
+   "oque": "Site oficial continua sem conteúdo. Conferir calendário 2027, taxas e aceite de escola privada. Não oficial (Jornal da USP, 2026): só EM e técnico; particular a partir de R$ 49,90; inscrição pela escola.",
+   "link": "https://obe.icmc.usp.br/calendario-edicao"
   },
   {
    "prioridade": "média",
-   "titulo": "AMC 8/10/12 (MAA, EUA)",
-   "oque": "Conferir taxa, datas 2026-27 e se aceita inscrição pela escola.",
-   "link": "https://maa.org/amc-international/"
+   "titulo": "AMC 8/10/12 (MAA) – escolas brasileiras",
+   "oque": "Ver se o Brasil participa do 'AMC International', como inscrever, taxas e datas 2026-27.",
+   "link": "https://maa.org/student-programs/amc/"
+  },
+  {
+   "prioridade": "média",
+   "titulo": "Torneios SESI de Robótica / FIRST LEGO League 2026-27",
+   "oque": "Site não abriu. Ver datas da regional do DF, taxa e se escola particular participa.",
+   "link": "https://www.firstlegleague.com.br/"
+  },
+  {
+   "prioridade": "média",
+   "titulo": "Onfil – Olimpíada Nacional de Filosofia (UFSM)",
+   "oque": "Site sem edital nem datas. Conferir edital 2027, séries aceitas e custo.",
+   "link": "https://onfilbr.org/"
+  },
+  {
+   "prioridade": "média",
+   "titulo": "OBS – Olimpíada Brasileira do Saber",
+   "oque": "Edital só no Google Drive (não abriu). Conferir séries, taxa por escola e datas 2027. Atenção: a sigla OBS já foi usada no Radar para a Olimpíada Brasileira de Sociologia.",
+   "link": "https://obssaberes.org/"
+  },
+  {
+   "prioridade": "média",
+   "titulo": "OBBiotec – Olimpíada Brasileira de Biotecnologia",
+   "oque": "Site não abriu. Conferir edição 2027, séries (8º EF ao EM) e se é gratuita.",
+   "link": "https://www.obbiotec.com.br/"
   },
   {
    "prioridade": "baixa",
@@ -39,229 +58,34 @@
   },
   {
    "prioridade": "baixa",
-   "titulo": "OBSAT – Olimpíada Brasileira de Satélites (MCTI)",
-   "oque": "Sem edição 2026 nem anúncio de 2027; conferir se ainda existe.",
-   "link": "https://dplnews.com/?p=219928"
+   "titulo": "OBT – Olimpíada Brasileira de Tecnologia (Alpha Lumen)",
+   "oque": "Página oficial só fala de 2021. Conferir edital 2027 e taxas.",
+   "link": "https://www.alphalumen.org.br/olimpiada-brasileira-de-tecnologia-obt/"
+  },
+  {
+   "prioridade": "baixa",
+   "titulo": "TVQ – Torneio Virtual de Química (IQ-Unicamp)",
+   "oque": "Edital no Google Drive. Conferir público, gratuidade e aceite de escola particular.",
+   "link": "https://sites.google.com/unicamp.br/torneio-virtual-de-quimica"
+  },
+  {
+   "prioridade": "baixa",
+   "titulo": "Outras do Guia Olímpico do Ceará 2026",
+   "oque": "OICEA, OBInvest, OBMACS, Technovation Girls, Torneio Juvenil de Robótica, Torneio Brasil de Robótica, Desafio Nacional Acadêmico, Olimpíada Nacional de Globalização: ver se são nacionais e se terão edição 2027.",
+   "link": "https://apistorage.seduc.ce.gov.br/paicidadecerta/wp-content/uploads/2026/04/08161453/Guia-Olimpico-do-Ceara.pdf"
   }
  ],
  "editais": {
-  "aviso": "Parte de editais refeita pelo Claude em 23/11 às 17h50 (o relatório da tarefa não ficou guardado). As olimpíadas não listadas aqui serão conferidas pela tarefa em 30/11.",
   "novidades": [
    {
-    "sigla": "OBLI.1",
-    "edicao": "2027.1",
-    "coluna": "Inscrição (início)",
-    "etapa": "Inscrição (início)",
-    "oficial": "23/11/2026",
-    "planilha": "25/11/2026",
-    "link": "https://www.seletaeducacao.com.br/obli"
-   },
-   {
-    "sigla": "OBLI.1",
-    "edicao": "2027.1",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "12/05/2027",
-    "planilha": "29/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obli"
-   },
-   {
-    "sigla": "OBLI.1",
-    "edicao": "2027.1",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (1ª Fase)",
-    "oficial": "19/05/2027",
-    "planilha": "06/05/2027",
-    "link": "https://www.seletaeducacao.com.br/obli"
-   },
-   {
-    "sigla": "OBLI.1",
-    "edicao": "2027.1",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "26/05/2027",
-    "planilha": "13/05/2027",
-    "link": "https://www.seletaeducacao.com.br/obli"
-   },
-   {
-    "sigla": "OBGP.1",
-    "edicao": "2027.1",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "10/03/2027",
-    "planilha": "10/03/2027",
-    "link": "https://www.seletaeducacao.com.br/obgp"
-   },
-   {
-    "sigla": "OBGP.1",
-    "edicao": "2027.1",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (1ª Fase)",
-    "oficial": "17/03/2027",
-    "planilha": "01/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obgp"
-   },
-   {
-    "sigla": "OBGP.1",
-    "edicao": "2027.1",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "24/03/2027",
-    "planilha": "08/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obgp"
-   },
-   {
-    "sigla": "OBMF.1",
-    "edicao": "2027.1",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "31/03/2027",
-    "planilha": "08/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obmf"
-   },
-   {
-    "sigla": "OBMF.1",
-    "edicao": "2027.1",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (1ª Fase)",
-    "oficial": "07/04/2027",
-    "planilha": "15/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obmf"
-   },
-   {
-    "sigla": "OBMF.1",
-    "edicao": "2027.1",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "14/04/2027",
-    "planilha": "22/04/2027",
-    "link": "https://www.seletaeducacao.com.br/obmf"
-   },
-   {
     "sigla": "OBNE",
     "edicao": "2027",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "26/05/2027",
-    "planilha": "27/05/2027",
-    "link": "https://www.seletaeducacao.com.br/obne"
-   },
-   {
-    "sigla": "OBNE",
-    "edicao": "2027",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (1ª Fase)",
-    "oficial": "02/06/2027",
-    "planilha": "03/06/2027",
-    "link": "https://www.seletaeducacao.com.br/obne"
-   },
-   {
-    "sigla": "OBNE",
-    "edicao": "2027",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "09/06/2027",
-    "planilha": "10/06/2027",
-    "link": "https://www.seletaeducacao.com.br/obne"
-   },
-   {
-    "sigla": "TNBIO",
-    "edicao": "2027",
-    "coluna": "Inscrição (início)",
-    "etapa": "Inscrição (início)",
-    "oficial": "23/11/2026",
-    "planilha": "25/11/2026",
-    "link": "https://www.seletaeducacao.com.br/tnbio"
-   },
-   {
-    "sigla": "TNBIO",
-    "edicao": "2027",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "25/08/2027",
-    "planilha": "13/05/2027",
-    "link": "https://www.seletaeducacao.com.br/tnbio"
-   },
-   {
-    "sigla": "TNBIO",
-    "edicao": "2027",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (1ª Fase)",
-    "oficial": "01/09/2027",
-    "planilha": "20/05/2027",
-    "link": "https://www.seletaeducacao.com.br/tnbio"
-   },
-   {
-    "sigla": "TNBIO",
-    "edicao": "2027",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "08/09/2027",
-    "planilha": "27/05/2027",
-    "link": "https://www.seletaeducacao.com.br/tnbio"
-   },
-   {
-    "sigla": "CANGURU",
-    "edicao": "2027",
-    "coluna": "Inscrição (início)",
-    "etapa": "Inscrição (início)",
-    "oficial": "17/11/2026",
-    "planilha": "01/12/2026",
-    "link": "https://www.cangurudematematicabrasil.com.br/"
-   },
-   {
-    "sigla": "CANGURU",
-    "edicao": "2027",
-    "coluna": "1ª Fase (início)",
-    "etapa": "Prova (data oficial)",
-    "oficial": "18/03/2027",
-    "planilha": "19/03/2027",
-    "link": "https://www.cangurudematematicabrasil.com.br/"
-   },
-   {
-    "sigla": "CANGURU",
-    "edicao": "2027",
-    "coluna": "1ª Fase (fim)",
-    "etapa": "Prova (último dia do período alternativo)",
-    "oficial": "24/03/2027",
-    "planilha": "25/03/2027",
-    "link": "https://www.cangurudematematicabrasil.com.br/"
-   },
-   {
-    "sigla": "CANGURU",
-    "edicao": "2027",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "01/06/2027",
-    "planilha": "02/06/2027",
-    "link": "https://www.cangurudematematicabrasil.com.br/"
-   },
-   {
-    "sigla": "OLITEF",
-    "edicao": "2027",
-    "coluna": "Inscrição (início)",
-    "etapa": "Inscrição (início)",
-    "oficial": "19/11/2026",
-    "planilha": "01/12/2026",
-    "link": "https://www.olitef.com.br/"
-   },
-   {
-    "sigla": "OLITEF",
-    "edicao": "2027",
-    "coluna": "Inscrição (fim)",
-    "etapa": "Inscrição (fim)",
-    "oficial": "01/09/2027",
-    "planilha": "01/09/2027",
-    "link": "https://www.olitef.com.br/"
-   },
-   {
-    "sigla": "OLITEF",
-    "edicao": "2027",
-    "coluna": "Resultado",
-    "etapa": "Resultado",
-    "oficial": "29/10/2027",
-    "planilha": "30/10/2027",
-    "link": "https://www.olitef.com.br/"
+    "coluna": "2ª Fase (início)",
+    "etapa": "2ª Fase (início – temática e treinamento)",
+    "oficial": "10/06/2027",
+    "planilha": "",
+    "link": "https://www.seletaeducacao.com.br/obne",
+    "mudanca": false
    }
   ],
   "encerradas": [],
@@ -269,48 +93,118 @@
   "observacoes": [
    {
     "sigla": "OLITEF",
-    "texto": "O cronograma oficial 2027 diz só \"Setembro/2027\" para a prova e envio das respostas até 30/09/2027; a planilha mantém a prova prevista de 08 a 12/09.",
+    "texto": "O cronograma oficial 2027 diz só \"Setembro/2027\" para a prova, com envio das respostas até 30/09/2027; a planilha mantém a prova prevista de 08 a 12/09.",
     "veiculo": "site oficial",
     "link": "https://www.olitef.com.br/"
-   },
-   {
-    "sigla": "TNBIO",
-    "texto": "A edição 2027 mudou para o 2º semestre (prova em setembro), bem diferente da previsão de maio.",
-    "veiculo": "site oficial",
-    "link": "https://www.seletaeducacao.com.br/tnbio"
-   },
-   {
-    "sigla": "CANGURU",
-    "texto": "Prova em 18/03/2027 (data oficial) ou de 19 a 24/03/2027; o site não mostra o fim das inscrições.",
-    "veiculo": "site oficial",
-    "link": "https://www.cangurudematematicabrasil.com.br/"
    }
   ],
   "manual": [
    {
     "prioridade": "alta",
+    "titulo": "OL.1 – Olimpíada de Literatura (17ª edição, de férias)",
+    "oque": "O regulamento oficial da 17ª edição (2026-2027) traz: inscrições de 19/11/2026 a 22/01/2027, prova online em 02/02/2027 e resultado em 11/02/2027. A planilha usa para a OL.1 a edição de maio (inscrições até 28/04, prova 06 a 14/05). Decidir se a 17ª entra no lugar da OL.1 ou como linha nova.",
+    "link": "https://www.olimpiadadeliteratura.com.br/storage/regulations/regulamento-geral-ol-17a-edicao1795117119.pdf"
+   },
+   {
+    "prioridade": "alta",
     "titulo": "OBB – Olimpíada Brasileira de Biologia",
-    "oque": "O site oficial não abriu. A 1ª fase costuma ser no início de março: conferir se já há regulamento ou inscrições 2027.",
+    "oque": "O site oficial não abre há duas semanas. A 1ª fase prevista é 03/03/2027: conferir regulamento e inscrições 2027.",
     "link": "https://olimpiadasdebiologia.butantan.gov.br/"
    },
    {
     "prioridade": "média",
-    "titulo": "OL.1 – Olimpíada de Literatura",
-    "oque": "O site mostra competições com inscrições até 22/01/2027 e evento em 02/02/2027, sem dizer se são a 17ª edição. Conferir no regulamento.",
-    "link": "https://www.olimpiadadeliteratura.com.br/"
+    "titulo": "CANGURU – fim das inscrições",
+    "oque": "O cronograma oficial 2027 (PDF) parece indicar o fim das inscrições em 12/03/2027, mas os nomes e as datas ficam em colunas separadas. Abrir o PDF e conferir antes de aplicar.",
+    "link": "https://canguru-de-matematica.s3.us-east-1.amazonaws.com/site-institucional/pdfs/20261112-cronograma-canguru-2027.pdf"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "MANDACARU – edição 2027",
+    "oque": "Site só fala da edição 2026; cronograma só em imagem. Ver se saiu regulamento/cronograma 2027 e copiar inscrições, data da prova, gabarito e resultado.",
+    "link": "https://olimpiadamandacaru.com.br/"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "ONHB – Olimpíada Nacional em História do Brasil",
+    "oque": "O site oficial não abriu. Ver se o regulamento e as inscrições 2027 já saíram (costumam abrir em fevereiro).",
+    "link": "https://www.olimpiadadehistoria.com.br/"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "OBHO – Olimpíada Brasileira de História Online",
+    "oque": "Cronograma só em imagem e regulamento no Google Drive. Ver se já existe a edição 2027.1 e suas datas (planilha prevê março).",
+    "link": "https://sites.google.com/view/obhonline"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "ODM – Olimpíada Distrital de Matemática",
+    "oque": "Nenhuma página oficial da ODM encontrada (site da Editora Opirus sem conteúdo). Conferir datas 2027, inscrições e se há nível para o EM.",
+    "link": "https://editoraopirus.com.br/"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "OIMSF – início das inscrições",
+    "oque": "O regulamento 2027 não traz o início das inscrições e ainda diz resultado em \"10 de agosto de 2026\". Ver os menus Inscrição e Calendário do site.",
+    "link": "https://www.matematicasemfronteiras.org/"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "OBRL – revisar a previsão",
+    "oque": "No site, a 1ª fase de 2026 aparece de 21 a 30/09 e a 2ª de 06 a 17/10; a planilha prevê 24/08–09/09 e 06–10/10/2027. O FAQ diz outra coisa (02 a 12/09). Conferir.",
+    "link": "https://www.obrl.com.br/"
+   },
+   {
+    "prioridade": "baixa",
+    "titulo": "OBQDFE, OBQJr e QUIMENINAS (PNOQ)",
+    "oque": "Os sites obquimica.org não abriram. Procurar o edital da XXVI OQDFE e o Calendário PNOQ 2027.",
+    "link": "https://distrito-federal.obquimica.org/"
+   },
+   {
+    "prioridade": "baixa",
+    "titulo": "OFB – data da prova",
+    "oque": "O site só mostra inscrições (1º/06 a 25/07/2026) e fase única sem data. Ver no regulamento (Google Docs) a data da prova e do resultado.",
+    "link": "https://docs.google.com/document/d/1-A11_pbi8LEZDhYyyBymr3oleJRjPMlePcVdfO4bz6E/edit?usp=drivesdk"
+   },
+   {
+    "prioridade": "baixa",
+    "titulo": "OBMEP MIRIM – edição 2027",
+    "oque": "A página só carrega com JavaScript. Ver se já existe regulamento da 6ª edição (2027).",
+    "link": "https://olimpiadamirim.obmep.org.br/"
+   },
+   {
+    "prioridade": "baixa",
+    "titulo": "OBNE e TNBIO – regulamentos 2027",
+    "oque": "Os regulamentos 2027 estão em Google Docs e não abriram. Conferir se trazem datas além das que estão na página.",
+    "link": "https://www.seletaeducacao.com.br/obne"
    }
   ],
   "semNovidade": [
-   "OBMEP",
-   "OP",
-   "OP BÊ À BÁ",
-   "MANDACARU",
+   "OBGP.1",
+   "OBGP.2",
+   "OBLI.1",
+   "OBLI.2",
+   "OBMF.1",
+   "OBMF.2",
+   "TNBIO",
+   "OLITEF",
+   "JACOB PALIS",
    "OBA",
    "OBAFOG",
-   "OMU",
+   "OBF",
+   "ONC",
+   "ONEE",
+   "OBR",
+   "OBMEP",
    "OBI",
+   "OMU",
+   "OBG",
+   "OE.1",
+   "OE.2",
    "OI.1",
-   "OE.1"
+   "OI.2",
+   "OL.2",
+   "OP",
+   "OP BÊ À BÁ"
   ]
  }
 }
