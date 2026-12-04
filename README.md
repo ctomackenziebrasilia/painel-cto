@@ -25,7 +25,7 @@ Funções no editor do Apps Script: `instalarViradaAutomatica` (liga), `testarVi
 |---|---|
 | `index.html` | A página (visual). |
 | `app.js` | O funcionamento da página. A constante `WEBAPP` guarda o endereço do Apps Script. Ao mudar, aumentar o `?v=N` no `index.html`. |
-| `dados.json` | Relatório da semana. **Atualizado toda segunda pela tarefa do Claude.** |
+| `dados.json` | Relatório da semana. **Atualizado toda quarta de manhã pela tarefa do Claude.** |
 | `scripts/Painel.gs` | Código do Apps Script (fica no projeto de script da planilha pública, conta do CTO). Depois de colar: Implantar → Gerenciar implantações → Nova versão. |
 | `logo-cto.webp` | Selo do CTO (o mesmo do Gerador de Certificados). |
 
