@@ -1,90 +1,102 @@
 {
- "atualizado": "2026-11-30",
- "proxima": "2026-12-09",
+ "atualizado": "2026-12-09",
+ "proxima": "2026-12-16",
  "radarNovasSemana": [
-  "OBSAT",
-  "OBBS",
-  "IYPT BRASIL",
-  "TM²",
-  "OBS",
-  "IAAC",
-  "LIGMAT",
-  "VITALIS",
-  "OBAPO",
-  "IYMC"
+  "OBSABER",
+  "OBBIOTEC",
+  "TVQ",
+  "AMC",
+  "ONG",
+  "MARATONA TECH",
+  "OBEMPREENDE",
+  "IA APLICADA",
+  "TFC",
+  "WSC"
  ],
  "radarManual": [
   {
-   "prioridade": "alta",
+   "prioridade": "média",
    "titulo": "OBE – Olimpíada Brasileira de Estatística (ICMC-USP)",
-   "oque": "Site oficial continua sem conteúdo. Conferir calendário 2027, taxas e aceite de escola privada. Não oficial (Jornal da USP, 2026): só EM e técnico; particular a partir de R$ 49,90; inscrição pela escola.",
+   "oque": "Site oficial continua sem conteúdo legível. Conferir calendário 2027, taxa para escola privada e regulamento. Não oficial: Agência FAPESP (2026) e Jornal da USP (só EM e técnico; particular a partir de R$ 49,90; inscrição pela escola).",
    "link": "https://obe.icmc.usp.br/calendario-edicao"
   },
   {
    "prioridade": "média",
-   "titulo": "AMC 8/10/12 (MAA) – escolas brasileiras",
-   "oque": "Ver se o Brasil participa do 'AMC International', como inscrever, taxas e datas 2026-27.",
-   "link": "https://maa.org/student-programs/amc/"
-  },
-  {
-   "prioridade": "média",
    "titulo": "Torneios SESI de Robótica / FIRST LEGO League 2026-27",
-   "oque": "Site não abriu. Ver datas da regional do DF, taxa e se escola particular participa.",
-   "link": "https://www.firstlegleague.com.br/"
+   "oque": "Site não abriu. Ver a regional do DF (data, local, se ainda está aberta), taxa por equipe e se escola particular participa. Oficial SESI: 9 a 15 anos. Não oficial (ABCdoABC): Festival nacional em Salvador, 18 a 21/03/2027.",
+   "link": "https://www.firstlegoleague.com.br/"
   },
   {
    "prioridade": "média",
    "titulo": "Onfil – Olimpíada Nacional de Filosofia (UFSM)",
-   "oque": "Site sem edital nem datas. Conferir edital 2027, séries aceitas e custo.",
+   "oque": "Site ainda mostra 2026, sem edital 2027. Já confirmado: inscrição por profissional da educação, escolas públicas e privadas, até 2 alunos por escola. Conferir edital 2027, taxa e séries.",
    "link": "https://onfilbr.org/"
   },
   {
    "prioridade": "média",
-   "titulo": "OBS – Olimpíada Brasileira do Saber",
-   "oque": "Edital só no Google Drive (não abriu). Conferir séries, taxa por escola e datas 2027. Atenção: a sigla OBS já foi usada no Radar para a Olimpíada Brasileira de Sociologia.",
-   "link": "https://obssaberes.org/"
+   "titulo": "ONTM – Olimpíada Nacional Titãs da Matemática",
+   "oque": "Site mostra a edição 2026 (online, 6º ano EF ao técnico), sem organizador, custo, datas nem regulamento. Conferir se é confiável, se aceita escola privada e as datas.",
+   "link": "https://edicao2026.titasdamatematica.com.br/"
   },
   {
    "prioridade": "média",
-   "titulo": "OBBiotec – Olimpíada Brasileira de Biotecnologia",
-   "oque": "Site não abriu. Conferir edição 2027, séries (8º EF ao EM) e se é gratuita.",
-   "link": "https://www.obbiotec.com.br/"
+   "titulo": "PolarOn – Olimpíada Nacional de Ambientes Marinhos e Polares (Uergs)",
+   "oque": "Gratuita, online, 9º ano EF à 3ª série EM. Última edição com datas é 2025. Conferir se continua (2026/2027).",
+   "link": "https://www.uergs.edu.br/4-polaron"
   },
   {
    "prioridade": "baixa",
    "titulo": "OBN – etapa local do DF",
-   "oque": "Conferir se haverá comitê no DF em 2027, quem organiza, datas e se aceita escola privada.",
+   "oque": "Site só traz 2026, sem lista de comitês. Perguntar ao Brazilian Brain Bee se haverá comitê no DF em 2027.",
    "link": "https://brazilianbrainbee.org/"
   },
   {
    "prioridade": "baixa",
    "titulo": "OBT – Olimpíada Brasileira de Tecnologia (Alpha Lumen)",
-   "oque": "Página oficial só fala de 2021. Conferir edital 2027 e taxas.",
+   "oque": "Página oficial só fala de 2021; última notícia é de 2024. Pode estar inativa: conferir edição 2026/2027.",
    "link": "https://www.alphalumen.org.br/olimpiada-brasileira-de-tecnologia-obt/"
   },
   {
    "prioridade": "baixa",
-   "titulo": "TVQ – Torneio Virtual de Química (IQ-Unicamp)",
-   "oque": "Edital no Google Drive. Conferir público, gratuidade e aceite de escola particular.",
-   "link": "https://sites.google.com/unicamp.br/torneio-virtual-de-quimica"
+   "titulo": "Sapientia e Celeritas (Instituto Vertere)",
+   "oque": "Sites só mostram 2023, mas aparecem na lista de olimpíadas aceitas pela UFMS 2027. Conferir se estão ativas (Celeritas: não confundir com ONIA/OBIATEC).",
+   "link": "https://olimpiadadofuturo.com.br/"
+  },
+  {
+   "prioridade": "baixa",
+   "titulo": "Restaura Natureza – Olimpíada Brasileira de Restauração de Ecossistemas (WWF-Brasil)",
+   "oque": "Gratuita, públicas e privadas, 7º ano EF à 2ª série EM. Última edição confirmada: 2025. Conferir 2026/2027.",
+   "link": "https://restauranatureza.org.br/"
+  },
+  {
+   "prioridade": "baixa",
+   "titulo": "OIMC (Alpha Lumen) e Olimpíada Camaleão da Química",
+   "oque": "Só aparecem edições de 2025. Conferir 2026/2027, custo e regulamento.",
+   "link": "https://oimc.olimpiadas.org.br/"
+  },
+  {
+   "prioridade": "baixa",
+   "titulo": "Conrad Challenge e Breakthrough Junior Challenge",
+   "oque": "Internacionais, em inglês. Ficaram fora do limite desta semana: inscrições 2026-27 do Conrad encerradas (próxima temporada deve abrir em ago/2027; US$ 499 por equipe na fase Innovation); Breakthrough 2027 sem datas (vídeos; 13 a 18 anos).",
+   "link": "https://conrad.spacecenter.org/"
   },
   {
    "prioridade": "baixa",
    "titulo": "Outras do Guia Olímpico do Ceará 2026",
-   "oque": "OICEA, OBInvest, OBMACS, Technovation Girls, Torneio Juvenil de Robótica, Torneio Brasil de Robótica, Desafio Nacional Acadêmico, Olimpíada Nacional de Globalização: ver se são nacionais e se terão edição 2027.",
+   "oque": "OBInvest (site diz \"novidades em breve\"), OBMACS (site não abriu), OICEA (só 2023), Desafio Nacional Acadêmico (sem datas nem organizador), Technovation Girls, Torneio Juvenil de Robótica e Torneio Brasil de Robótica: ver se são nacionais e terão edição 2027.",
    "link": "https://apistorage.seduc.ce.gov.br/paicidadecerta/wp-content/uploads/2026/04/08161453/Guia-Olimpico-do-Ceara.pdf"
   }
  ],
  "editais": {
   "novidades": [
    {
-    "sigla": "OBNE",
+    "sigla": "CANGURU",
     "edicao": "2027",
-    "coluna": "2ª Fase (início)",
-    "etapa": "2ª Fase (início – temática e treinamento)",
-    "oficial": "10/06/2027",
+    "coluna": "Inscrição (fim)",
+    "etapa": "Fim das inscrições",
+    "oficial": "12/03/2027",
     "planilha": "",
-    "link": "https://www.seletaeducacao.com.br/obne",
+    "link": "https://canguru-de-matematica.s3.us-east-1.amazonaws.com/site-institucional/pdfs/20261112-cronograma-canguru-2027.pdf",
     "mudanca": false
    }
   ],
@@ -93,7 +105,7 @@
   "observacoes": [
    {
     "sigla": "OLITEF",
-    "texto": "O cronograma oficial 2027 diz só \"Setembro/2027\" para a prova, com envio das respostas até 30/09/2027; a planilha mantém a prova prevista de 08 a 12/09.",
+    "texto": "O cronograma oficial 2027 continua dizendo só \"Setembro/2027\" para a prova, com envio das respostas até 30/09/2027; o regulamento 2027 remete ao calendário do site. A planilha mantém a prova prevista de 08 a 12/09.",
     "veiculo": "site oficial",
     "link": "https://www.olitef.com.br/"
    }
@@ -102,80 +114,74 @@
    {
     "prioridade": "alta",
     "titulo": "OL.1 – Olimpíada de Literatura (17ª edição, de férias)",
-    "oque": "O regulamento oficial da 17ª edição (2026-2027) traz: inscrições de 19/11/2026 a 22/01/2027, prova online em 02/02/2027 e resultado em 11/02/2027. A planilha usa para a OL.1 a edição de maio (inscrições até 28/04, prova 06 a 14/05). Decidir se a 17ª entra no lugar da OL.1 ou como linha nova.",
+    "oque": "Regulamento oficial da 17ª edição (2026-2027) continua valendo: inscrições de 19/11/2026 a 22/01/2027, prova online em 02/02/2027 e resultado em 11/02/2027. A planilha usa para a OL.1 a edição de maio (18ª ainda não publicada). Decidir se a 17ª entra no lugar da OL.1 ou como linha nova.",
     "link": "https://www.olimpiadadeliteratura.com.br/storage/regulations/regulamento-geral-ol-17a-edicao1795117119.pdf"
    },
    {
     "prioridade": "alta",
     "titulo": "OBB – Olimpíada Brasileira de Biologia",
-    "oque": "O site oficial não abre há duas semanas. A 1ª fase prevista é 03/03/2027: conferir regulamento e inscrições 2027.",
+    "oque": "O site oficial não abre há três semanas. A 1ª fase prevista é 03/03/2027: conferir regulamento e inscrições da XXIII OBB.",
     "link": "https://olimpiadasdebiologia.butantan.gov.br/"
    },
    {
     "prioridade": "média",
-    "titulo": "CANGURU – fim das inscrições",
-    "oque": "O cronograma oficial 2027 (PDF) parece indicar o fim das inscrições em 12/03/2027, mas os nomes e as datas ficam em colunas separadas. Abrir o PDF e conferir antes de aplicar.",
+    "titulo": "CANGURU – confirmar fim das inscrições",
+    "oque": "A novidade de 12/03/2027 vem do cronograma oficial 2027 em PDF, em que nomes e datas ficam em colunas separadas (reconstrução coerente: provas liberadas em 15/03 e prova em 18/03). Abrir o PDF e conferir antes de aplicar.",
     "link": "https://canguru-de-matematica.s3.us-east-1.amazonaws.com/site-institucional/pdfs/20261112-cronograma-canguru-2027.pdf"
    },
    {
     "prioridade": "média",
-    "titulo": "MANDACARU – edição 2027",
-    "oque": "Site só fala da edição 2026; cronograma só em imagem. Ver se saiu regulamento/cronograma 2027 e copiar inscrições, data da prova, gabarito e resultado.",
-    "link": "https://olimpiadamandacaru.com.br/"
+    "titulo": "MANDACARU – data da prova, fases e resultado",
+    "oque": "Site só fala da edição 2026; cronograma só em imagem. Abrir a imagem do cronograma para tirar a data da prova e do resultado e ver se saiu o regulamento/cronograma 2027.",
+    "link": "https://olimpiadamandacaru.com.br/cronograma-2026/"
+   },
+   {
+    "prioridade": "média",
+    "titulo": "OFB – data da prova",
+    "oque": "Regulamento oficial de 2026 (2ª edição): prova de 24 a 30/08/2026 e premiações em outubro/2026. Não há edição 2027 ainda. Se quiserem, prever no painel a 1ª Fase de 24/08 a 30/08/2027.",
+    "link": "https://docs.google.com/document/d/1-A11_pbi8LEZDhYyyBymr3oleJRjPMlePcVdfO4bz6E/edit?usp=drivesdk"
    },
    {
     "prioridade": "média",
     "titulo": "ONHB – Olimpíada Nacional em História do Brasil",
-    "oque": "O site oficial não abriu. Ver se o regulamento e as inscrições 2027 já saíram (costumam abrir em fevereiro).",
+    "oque": "O site oficial não abriu de novo. Ver se o regulamento e as inscrições da 19ª ONHB (2027) já saíram.",
     "link": "https://www.olimpiadadehistoria.com.br/"
    },
    {
     "prioridade": "média",
     "titulo": "OBHO – Olimpíada Brasileira de História Online",
-    "oque": "Cronograma só em imagem e regulamento no Google Drive. Ver se já existe a edição 2027.1 e suas datas (planilha prevê março).",
+    "oque": "Cronograma só em imagem e regulamento no Google Drive; o site ainda mostra a 2026.2. Ver se já existe a edição 2027.1 e suas datas (planilha prevê março).",
     "link": "https://sites.google.com/view/obhonline"
    },
    {
     "prioridade": "média",
     "titulo": "ODM – Olimpíada Distrital de Matemática",
-    "oque": "Nenhuma página oficial da ODM encontrada (site da Editora Opirus sem conteúdo). Conferir datas 2027, inscrições e se há nível para o EM.",
+    "oque": "Nenhuma página oficial da ODM encontrada (site da Editora Opirus sem conteúdo da ODM). Conferir datas 2027 e inscrições, talvez direto com o organizador.",
     "link": "https://editoraopirus.com.br/"
    },
    {
-    "prioridade": "média",
-    "titulo": "OIMSF – início das inscrições",
-    "oque": "O regulamento 2027 não traz o início das inscrições e ainda diz resultado em \"10 de agosto de 2026\". Ver os menus Inscrição e Calendário do site.",
-    "link": "https://www.matematicasemfronteiras.org/"
+    "prioridade": "baixa",
+    "titulo": "OIMSF – resultado e início das inscrições",
+    "oque": "O regulamento 2027 confirma inscrição até 17/05 e prova de 18 a 25/05, mas não traz o início das inscrições e ainda diz resultado em \"10 de agosto de 2026\". Ver os menus Calendário e Inscrição no navegador.",
+    "link": "https://www.matematicasemfronteiras.org/calendario.html"
    },
    {
-    "prioridade": "média",
-    "titulo": "OBRL – revisar a previsão",
-    "oque": "No site, a 1ª fase de 2026 aparece de 21 a 30/09 e a 2ª de 06 a 17/10; a planilha prevê 24/08–09/09 e 06–10/10/2027. O FAQ diz outra coisa (02 a 12/09). Conferir.",
+    "prioridade": "baixa",
+    "titulo": "OBRL – edital XIII (2027)",
+    "oque": "O site ainda mostra a XII edição com datas contraditórias (1ª fase 24/08–09/09 e 21–30/09; FAQ 02–12/09). Conferir quando sair o edital 2027.",
     "link": "https://www.obrl.com.br/"
    },
    {
     "prioridade": "baixa",
-    "titulo": "OBQDFE, OBQJr e QUIMENINAS (PNOQ)",
-    "oque": "Os sites obquimica.org não abriram. Procurar o edital da XXVI OQDFE e o Calendário PNOQ 2027.",
+    "titulo": "OBQDFE – edital da XXVI OQDFE",
+    "oque": "O site distrito-federal.obquimica.org não abriu. Ver se o edital 2027 saiu (OBQJr e QUIMENINAS ainda sem calendário PNOQ 2027).",
     "link": "https://distrito-federal.obquimica.org/"
    },
    {
     "prioridade": "baixa",
-    "titulo": "OFB – data da prova",
-    "oque": "O site só mostra inscrições (1º/06 a 25/07/2026) e fase única sem data. Ver no regulamento (Google Docs) a data da prova e do resultado.",
-    "link": "https://docs.google.com/document/d/1-A11_pbi8LEZDhYyyBymr3oleJRjPMlePcVdfO4bz6E/edit?usp=drivesdk"
-   },
-   {
-    "prioridade": "baixa",
-    "titulo": "OBMEP MIRIM – edição 2027",
-    "oque": "A página só carrega com JavaScript. Ver se já existe regulamento da 6ª edição (2027).",
-    "link": "https://olimpiadamirim.obmep.org.br/"
-   },
-   {
-    "prioridade": "baixa",
-    "titulo": "OBNE e TNBIO – regulamentos 2027",
-    "oque": "Os regulamentos 2027 estão em Google Docs e não abriram. Conferir se trazem datas além das que estão na página.",
-    "link": "https://www.seletaeducacao.com.br/obne"
+    "titulo": "OBF – calendário 2027",
+    "oque": "A página do calendário 2027 no Graxaim não abriu; a de 2026 confirma as datas usadas na previsão.",
+    "link": "https://app.graxaim.org/obf/2027/open_page/calendario"
    }
   ],
   "semNovidade": [
@@ -185,18 +191,24 @@
    "OBLI.2",
    "OBMF.1",
    "OBMF.2",
+   "OBNE",
    "TNBIO",
+   "OIMSF",
    "OLITEF",
    "JACOB PALIS",
+   "OBMEP",
+   "OBMEP MIRIM",
+   "OBI",
+   "OMU",
+   "OBR",
+   "OBRL",
+   "ONC",
    "OBA",
    "OBAFOG",
    "OBF",
-   "ONC",
+   "OBQJr",
+   "QUIMENINAS",
    "ONEE",
-   "OBR",
-   "OBMEP",
-   "OBI",
-   "OMU",
    "OBG",
    "OE.1",
    "OE.2",
